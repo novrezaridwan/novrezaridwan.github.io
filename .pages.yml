@@ -1,0 +1,291 @@
+# Pages CMS configuration — open https://app.pagescms.org and pick this repository.
+# Every save commits to GitHub; the "Deploy" workflow then rebuilds the site (1–2 min).
+
+media:
+  input: assets/img
+  output: /assets/img
+
+content:
+  # ------------------------------------------------------------------ projects
+  - name: projects
+    label: Projects
+    type: collection
+    path: content/projects
+    format: json
+    filename: "{primary}.json"
+    view:
+      primary: card_title
+      fields: [card_title, card_subtitle, order, draft]
+      sort: order
+      order: asc
+    fields:
+      - name: card_title
+        label: Card title
+        description: Shown on the project card (e.g. "BattlePay • India"). Also used for the file name / URL of a new project.
+        type: string
+        required: true
+      - name: card_subtitle
+        label: Card subtitle
+        type: string
+      - name: thumbnail
+        label: Card image (4:3)
+        type: image
+      - name: order
+        label: Order
+        description: Lower numbers come first on the Work page and in "More Projects".
+        type: number
+      - name: draft
+        label: Hide this project (draft)
+        type: boolean
+      - name: title
+        label: Page title (big heading on the project page)
+        type: string
+        required: true
+      - name: client
+        label: Client
+        type: string
+      - name: year
+        label: Year
+        type: string
+      - name: description
+        label: Intro
+        type: rich-text
+        options:
+          format: html
+      - name: tags
+        label: Scope of work (tags)
+        type: string
+        list: true
+      - name: live_url
+        label: Live site link
+        description: Leave empty to hide the "View Live Site" link.
+        type: string
+      - name: live_label
+        label: Live site link text
+        type: string
+        default: View Live Site
+      - name: seo_title
+        label: Browser tab / SEO title
+        type: string
+      - name: blocks
+        label: Page content
+        description: Build the case study from text and image blocks, in order.
+        type: block
+        list:
+          collapsible:
+            collapsed: true
+        blocks:
+          - name: text
+            label: Text
+            fields:
+              - name: text
+                label: Text
+                type: rich-text
+                options:
+                  format: html
+          - name: image
+            label: Image (full width)
+            fields:
+              - name: image
+                label: Image
+                type: image
+          - name: two-images
+            label: Two images side by side
+            fields:
+              - name: image
+                label: Left image
+                type: image
+              - name: image_2
+                label: Right image
+                type: image
+
+  # ------------------------------------------------------------------ site & home
+  - name: site
+    label: Home & site settings
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: name
+        label: Your name
+        type: string
+      - name: role
+        label: Role
+        type: string
+      - name: avatar
+        label: Avatar (nav, buttons, contact panel)
+        type: image
+      - name: email
+        label: Email
+        type: string
+      - name: whatsapp
+        label: WhatsApp / book-a-call link
+        type: string
+      - name: instagram
+        label: Instagram link
+        type: string
+      - name: linkedin
+        label: LinkedIn link
+        type: string
+      - name: location
+        label: Location
+        type: string
+      - name: seo_title
+        label: Home browser tab / SEO title
+        type: string
+      - name: seo_description
+        label: SEO description
+        type: text
+
+      - name: hero
+        label: Hero
+        type: object
+        fields:
+          - { name: show_badge, label: Show availability badge, type: boolean }
+          - { name: badge, label: Badge text, type: string }
+          - { name: title_gray, label: Heading (gray part), type: string }
+          - { name: title_black, label: Heading (black part), type: string }
+          - { name: lead_bold, label: Intro (black part), type: string }
+          - { name: lead_rest, label: Intro (gray part), type: text }
+          - { name: button, label: Button text, type: string }
+
+      - name: logos
+        label: Client logos (running ticker)
+        type: image
+        list: true
+
+      - name: latest
+        label: Latest Projects (Home)
+        type: object
+        fields:
+          - { name: title, label: Heading, type: string }
+          - name: projects
+            label: Projects shown (exactly 4 file names, e.g. kalg, houp, tiptip, umma)
+            type: string
+            list:
+              min: 4
+              max: 4
+          - { name: view_all, label: '"View all" link text', type: string }
+
+      - name: services
+        label: Services
+        type: object
+        fields:
+          - { name: title_gray, label: Heading (gray part), type: string }
+          - { name: title_black, label: Heading (black part), type: string }
+          - { name: stack_title, label: Design stack title, type: string }
+          - name: tools
+            label: Design stack icons
+            type: select
+            list: true
+            options:
+              values: [figma, framer, trello, jira, notion, chatgpt, claude]
+          - name: items
+            label: Services list
+            type: object
+            list: true
+            fields:
+              - name: icon
+                label: Icon
+                type: select
+                options:
+                  values: [strategy, e2e, ai, dashboard, mobile, design-system]
+              - { name: label, label: Text, type: string }
+
+      - name: about
+        label: About
+        type: object
+        fields:
+          - { name: title_gray, label: Heading (gray part), type: string }
+          - { name: title_black, label: Heading (black part), type: string }
+          - { name: photo, label: Photo, type: image }
+          - { name: history_title, label: Work history title, type: string }
+          - name: jobs
+            label: Work history (first 3 are shown)
+            type: object
+            list: true
+            fields:
+              - { name: company, label: Company, type: string }
+              - { name: role, label: Role, type: string }
+              - { name: years, label: Years, type: string }
+          - name: bio
+            label: Bio paragraphs
+            type: object
+            list: true
+            fields:
+              - { name: bold, label: Opening (black), type: text }
+              - { name: rest, label: Rest (gray), type: text }
+
+      - name: trusted
+        label: Trusted by
+        type: object
+        fields:
+          - { name: label, label: Text, type: string }
+          - { name: label_bold, label: Bold word, type: string }
+
+      - name: projects_page
+        label: Work page
+        type: object
+        fields:
+          - { name: title, label: Heading, type: string }
+          - { name: subtitle, label: Subtitle, type: string }
+          - { name: seo_title, label: Browser tab / SEO title, type: string }
+
+      - name: cta
+        label: '"Interested in working together?" box'
+        type: object
+        fields:
+          - { name: line_gray, label: Line 1 (gray), type: string }
+          - { name: line_black, label: Line 2 (black), type: string }
+          - { name: button, label: Button text, type: string }
+
+      - name: more_projects
+        label: More Projects (project pages)
+        type: object
+        fields:
+          - { name: title, label: Heading, type: string }
+          - { name: placeholder_gray, label: Empty card text (gray), type: string }
+          - { name: placeholder_black, label: Empty card text (black), type: string }
+
+      - name: footer
+        label: Footer
+        type: object
+        fields:
+          - { name: lets, label: First word, type: string }
+          - { name: words, label: Rotating words, type: string, list: true }
+          - { name: line_gray, label: Second line (gray), type: string }
+          - { name: copyright, label: Copyright, type: string }
+          - { name: big_word, label: Big word at the bottom, type: string }
+
+      - name: speak
+        label: Floating "Speak to me" pill
+        type: object
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: subtitle, label: Subtitle, type: string }
+
+      - name: contact_panel
+        label: Contact panel ("Request a quote")
+        type: object
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: subtitle, label: Subtitle, type: string }
+          - { name: call_link, label: Book-a-call link text, type: string }
+          - { name: name_label, label: Name label, type: string }
+          - { name: email_label, label: Email label, type: string }
+          - { name: message_label, label: Message label, type: string }
+          - { name: button, label: Button text, type: string }
+          - { name: note, label: Bottom note, type: string }
+          - { name: note_bold, label: Bottom note (bold part), type: string }
+          - name: formspree_id
+            label: Formspree form ID (optional)
+            description: Paste the ID from formspree.io (e.g. xyzabcd) to receive messages straight in your inbox. Empty = opens the visitor's email app.
+            type: string
+
+      - name: not_found
+        label: 404 page
+        type: object
+        fields:
+          - { name: title, label: Heading, type: string }
+          - { name: text, label: Text, type: string }
+          - { name: button, label: Button text, type: string }

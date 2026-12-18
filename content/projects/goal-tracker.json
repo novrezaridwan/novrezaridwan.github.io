@@ -1,0 +1,49 @@
+{
+  "title": "Goal Tracker – Football Community & Match Discovery Platform",
+  "order": 17,
+  "draft": false,
+  "card_title": "Goal Tracker • US",
+  "card_subtitle": "Football Community & Match Discovery Platform",
+  "thumbnail": "/assets/img/k4VEwZY0LBH7KgmQxw00atFceuc.webp",
+  "client": "Goal Tracker • US",
+  "year": "2021",
+  "description": "<p>Goal Tracker is a community platform that helps amateur football players discover nearby matches, join local teams, and track their football activities. I designed the core mobile experience, focusing on game discovery, match details, personalized content, and intuitive navigation to make finding and organizing local football games effortless.</p>",
+  "tags": [
+    "Product Design",
+    "Mobile App",
+    "Community Platform",
+    "Match Discovery",
+    "User Experience",
+    "Sports Tech",
+    "Design System"
+  ],
+  "live_url": "",
+  "live_label": "View Live Site",
+  "seo_title": "Goal Tracker – Football Community & Match Discovery Platform",
+  "blocks": [
+    {
+      "_block": "image",
+      "image": "/assets/img/josMamjwflCogFYrdJMDHvwKSd8.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Discover Local Matches</h2><p>Designed the primary discovery experience where players can browse nearby football games, filter by date, view available slots, and quickly join matches.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/BOKsnf3filNxiCVsCrYUpID1M.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Game Details</h2><p>Created a comprehensive match detail page containing venue, player capacity, pricing, schedule, organizer information, and registration flow.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/UGZp88VmNZcwRcXZ15SjRrLrbk.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Personalized News Feed</h2><p>Built an onboarding experience allowing players to personalize their football news by selecting leagues and competitions they want to follow.</p><h3>My Contribution</h3><ul><li>Product Discovery</li><li>UX Flow</li><li>Wireframing</li><li>High-fidelity UI Design</li><li>Interactive Prototype</li><li>Developer Handoff</li></ul><h2>Outcome</h2><p>The platform streamlined how amateur football players discover and join local games while providing organizers with a centralized experience for managing community matches.</p>"
+    }
+  ]
+}

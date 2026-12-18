@@ -1,0 +1,69 @@
+{
+  "title": "TipTip – Empowering Creators to Monetize Their Communities",
+  "order": 3,
+  "draft": false,
+  "card_title": "TipTip Indonesia • Series A ($13M Funded)",
+  "card_subtitle": "Creator Economy Platform",
+  "thumbnail": "/assets/img/19bcwPeOipvul30Rlm6uw1Fo6M.webp",
+  "client": "TipTip Indonesia • Series A ($13M Funded)",
+  "year": "2022",
+  "description": "<p>TipTip is a creator economy platform that enables creators to monetize their audience through paid events, subscriptions, digital content, and direct fan engagement. As one of the core Product Designers, I contributed to the end-to-end experience across multiple product areas, helping scale the platform through user-centered design, design systems, and cross-functional collaboration.</p>",
+  "tags": [
+    "Product Design",
+    "Mobile App",
+    "Creator Economy",
+    "Design System",
+    "Growth",
+    "UX Research",
+    "Dashboard"
+  ],
+  "live_url": "https://tiptip.id/",
+  "live_label": "View Live Site",
+  "seo_title": "TipTip – Empowering Creators to Monetize Their Communities",
+  "blocks": [
+    {
+      "_block": "image",
+      "image": "/assets/img/pME6C5M8mdLeJlooJg6z8L5qtQs.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Bringing the creator economy into one app</h2><p>Instead of relying on multiple platforms, TipTip brings together content discovery, creator engagement, digital products, and monetization into a single mobile experience. Every feature was designed to make discovering and supporting creators feel effortless.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/gtIRiLM5tUNir0eLty4IV3hQGWI.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Designing seamless monetization experiences</h2><p>Monetization should feel like a natural extension of the creator experience not a complicated transaction. I designed purchasing flows for live events, memberships, and digital products that reduce friction while building user trust.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/I48kogcHqDhuErPewYEzuxjz3Q.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Giving creators better control</h2><p>As creators grow, managing content and revenue becomes increasingly complex. The desktop experience brings analytics, audience management, and creator tools together into a single workspace that supports everyday business decisions.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/h5iVEyjcAAY50Y8G0q9WW4QEc.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Simplifying content management</h2><p>As creators publish more content, managing assets efficiently becomes increasingly important. I designed a centralized content management experience that makes publishing, organizing, and maintaining creator content faster and more intuitive.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/6JMVP0Y87i0jAzzf4ag7hElAUus.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Powering operations behind the scenes</h2><p>Behind every great creator platform is an efficient operations team. I designed internal tools that help operational teams review creators, verify accounts, moderate content, and resolve issues faster while reducing repetitive manual work.</p><h2>Building a scalable product ecosystem</h2><p>Designing across multiple platforms required a shared design language. I contributed reusable components, interaction patterns, and product standards that improved consistency and accelerated collaboration between design and engineering.</p><h2>My Contribution</h2><ul><li>Led the design of <strong>~70% of TipTip's core product experiences</strong> across mobile and web.</li><li>Owned the <strong>Core Experience</strong> and <strong>Marketing Technology (Payments)</strong> product areas.</li><li>Designed end-to-end user journeys from research and ideation to high-fidelity prototypes and developer handoff.</li><li>Built and evolved a scalable <strong>Design System</strong> in Figma to improve consistency and delivery speed.</li><li>Worked closely with Product Managers, Engineers, and stakeholders to deliver user-centered solutions.</li><li>Contributed to product scalability during a period of rapid company growth and successful funding.</li></ul>"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Outcome</h2><p>By contributing across consumer experiences, creator tools, desktop platforms, and internal operations, I helped shape a more connected creator ecosystem that supports content discovery, creator growth, and scalable product development.</p>"
+    }
+  ]
+}

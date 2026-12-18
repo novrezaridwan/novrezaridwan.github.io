@@ -1,0 +1,75 @@
+{
+  "title": "houp - Telehealth Platform & Instant Prescription",
+  "order": 2,
+  "draft": false,
+  "card_title": "houp",
+  "card_subtitle": "Telehealth Platform",
+  "thumbnail": "/assets/img/7HUpdUpgmb8lBRNJX6fIwVyG4.webp",
+  "client": "houp",
+  "year": "2025",
+  "description": "<p>houp is a telehealth platform designed to streamline online consultations through structured medical assessments and doctor-reviewed instant prescriptions. I designed the end-to-end patient and doctor experience, helping reduce consultation time while maintaining safety, trust, and clinical decision-making.</p>",
+  "tags": [
+    "Product Design",
+    "UX Research",
+    "Mobile App",
+    "Doctor Dashboard",
+    "Patient Experience",
+    "Telehealth",
+    "Design System"
+  ],
+  "live_url": "https://houp.co/",
+  "live_label": "View Live Site",
+  "seo_title": "houp - Telehealth Platform & Instant Prescription",
+  "blocks": [
+    {
+      "_block": "text",
+      "text": "<h2>Every consultation starts with structured medical data.</h2><p>Traditional telemedicine often relies on lengthy conversations before a doctor can make a decision.</p><p>Instead, houp guides users through tailored medical assessments, collecting only the information doctors need to evaluate treatment eligibility quickly and safely.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/mmUUrpHsTAuAz00klj5DVRbPSBU.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Helping doctors make faster clinical decisions.</h2><p>The doctor dashboard summarizes patient assessments into a clear review flow, allowing physicians to understand eligibility, review medical history, and issue prescriptions without reading long chat conversations.</p><p>The experience keeps doctors in control while dramatically reducing consultation time.</p>"
+    },
+    {
+      "_block": "two-images",
+      "image": "/assets/img/NZhFNSjzdRdiPvnY92RFrNAZcak.webp",
+      "image_2": "/assets/img/3se6LkoDDQKSSCkX6amvGDzMHo.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Instant prescriptions without compromising safety.</h2><p>Once reviewed by a licensed doctor, eligible users can receive prescriptions in minutes.</p><p>The experience balances speed with responsible medical decision-making through structured workflows and clear patient communication.</p>"
+    },
+    {
+      "_block": "two-images",
+      "image": "/assets/img/3se6LkoDDQKSSCkX6amvGDzMHo.webp",
+      "image_2": "/assets/img/UHsrggbH3XIrPCVXnUPDQG6DUPg.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>One platform, multiple treatment journeys.</h2><p>The system was designed to scale beyond erectile dysfunction by supporting multiple treatment categories, each with its own assessment flow, medical indicators, and prescription logic.</p><p>This foundation allows new healthcare services to be introduced without redesigning the core experience.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/RPG1Xn9lpgLGpEsEAWoanWgNQ.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>From consultation to medication delivery.</h2><p>After receiving a prescription, users can seamlessly complete payment and continue their treatment journey without leaving the platform.</p><p>Every step was designed to reduce friction while maintaining trust and privacy.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/wNIvE0fiWF0foJ7v5v9fGiR2Rtc.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Building trust before the first consultation.</h2><p>Healthcare products require confidence before conversion.</p><p>The landing experience communicates medical credibility, privacy, and treatment transparency while guiding users into their first assessment.</p>"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Outcome</h2><p>By replacing long chat-based consultations with structured medical assessments and streamlined doctor workflows, houp delivers a faster and more scalable telehealth experience without sacrificing clinical safety.</p>"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Glowmify - Premium Shoppable Video Marketplace",
+  "order": 12,
+  "draft": false,
+  "card_title": "Glowmify • Australia",
+  "card_subtitle": "Mobile E-commerce & Video Commerce Platform",
+  "thumbnail": "/assets/img/Y29WQzlzsJQ6DZjqpvEiN78cJf4.webp",
+  "client": "Glowmify • Australia",
+  "year": "2025",
+  "description": "<p>Glowmify is a mobile-first fashion and lifestyle marketplace that combines short-form video content with seamless shopping experiences. Inspired by social platforms, it enables users to discover products, watch creator content, and purchase items without interrupting their browsing journey.</p>",
+  "tags": [
+    "Product Design",
+    "Mobile App",
+    "E-commerce",
+    "Video Commerce",
+    "Marketplace",
+    "Seller Dashboard",
+    "Design System",
+    "Prototyping"
+  ],
+  "live_url": "",
+  "live_label": "View Live Site",
+  "seo_title": "Glowmify - Premium Shoppable Video Marketplace",
+  "blocks": [
+    {
+      "_block": "two-images",
+      "image": "/assets/img/507gYSIYuxP1a8Zhb1EvtgMo.webp",
+      "image_2": "/assets/img/Oq6SqlJG3zkjUQoj6sbubcDVnkY.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Discover products through content</h2><p>Instead of starting with traditional product grids, Glowmify introduces products through immersive short-form videos and curated collections. The experience encourages exploration while keeping shopping intuitive and effortless.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/qlOeJrfTQ2nllPD6Aq90hGeg.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Where inspiration meets shopping</h2><p>The home experience combines personalized recommendations, product categories, and creator-driven content into a single discovery feed. Users can move naturally between browsing, watching, and shopping without unnecessary friction.</p>"
+    },
+    {
+      "_block": "two-images",
+      "image": "/assets/img/Jba8TcPdlKomyNVzpuei8vfbKA4.webp",
+      "image_2": "/assets/img/y7VwQZW4do5A79w7HldTa9Lkg.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Shopping without leaving the video</h2><p>Products remain accessible while users watch content. Key information including pricing, ratings, and purchase actions is surfaced directly within the video experience, reducing friction between inspiration and conversion. Interactive product tagging within videos is a common pattern in shoppable video experiences because it shortens the path from discovery to purchase.</p>"
+    },
+    {
+      "_block": "two-images",
+      "image": "/assets/img/onjlSj4ijnDnGmmkZLzRBX7XKc.webp",
+      "image_2": "/assets/img/Kdb0cIRWsmepK1lS5oDhZa3E16k.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Designed for confident purchasing</h2><p>The product detail experience focuses on helping users make faster purchasing decisions through rich product media, clear pricing, reviews, seller information, and streamlined purchase actions.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/aCwTivYKmB6qR9mbayAetVB45M.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Supporting both buyers and sellers</h2><p>Glowmify was designed as a two-sided marketplace. Alongside the customer experience, I designed seller tools for product management, order tracking, and marketplace operations, creating a scalable ecosystem for both audiences.</p><h2>My Contribution</h2><ul><li>Led the end-to-end product design from concept exploration to high-fidelity mobile interfaces.</li><li>Designed the complete shopping journey, including onboarding, content discovery, shoppable video feeds, product pages, checkout, and seller experiences.</li><li>Combined social media interaction patterns with e-commerce workflows to create a seamless video-first shopping experience.</li><li>Built reusable design components and scalable design systems to support future marketplace growth.</li><li>Collaborated closely with stakeholders to balance business goals, user engagement, and conversion-focused design.</li></ul><h2>Outcome</h2><p>Glowmify demonstrates how thoughtful product design can transform content discovery into a seamless shopping experience.</p><p>By combining short-form video, intuitive product exploration, and frictionless purchasing, the platform creates an engaging marketplace where inspiration naturally leads to conversion.</p>"
+    }
+  ]
+}

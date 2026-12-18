@@ -1,0 +1,66 @@
+{
+  "title": "Sportto - Predictive Sports Engagement Platform",
+  "order": 8,
+  "draft": false,
+  "card_title": "Sportto • US",
+  "card_subtitle": "Sports Prediction Marketplace (Web & Mobile)",
+  "thumbnail": "/assets/img/JDu60QQfm4R3GFMCDAJjzFPXks.webp",
+  "client": "Sportto • US",
+  "year": "2025",
+  "description": "<p>Sportto is a real-time sports prediction platform where users engage with live sporting events through market-based predictions. Inspired by prediction markets and gamified experiences, the platform transforms live sports data into an intuitive, fast-paced experience across web and mobile. Real-time prediction experiences are increasingly used to increase fan engagement by encouraging active participation throughout live events.</p>",
+  "tags": [
+    "Product Design",
+    "Web App",
+    "Mobile App",
+    "Dashboard",
+    "Prediction Experience",
+    "Landing Page",
+    "Design System",
+    "Prototyping"
+  ],
+  "live_url": "",
+  "live_label": "View Live Site",
+  "seo_title": "Sportto - Predictive Sports Engagement Platform",
+  "blocks": [
+    {
+      "_block": "image",
+      "image": "/assets/img/NqRN3oaZSQLZNTaKTUc3thXSKU.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Turning sports into interactive experiences</h2><p>Rather than simply following match results, Sportto allows fans to actively participate by predicting live outcomes. The experience was designed to make market-based predictions feel simple, engaging, and accessible even for first-time users.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/5ZdSZwwpCSpwDt9HZIequ5edK0.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Real-time predictions, simplified</h2><p>The prediction marketplace displays dozens of live events simultaneously without overwhelming users. Clear hierarchy, filtering, live odds, and quick actions help users scan opportunities and make confident decisions in seconds.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/lYPzGoyopHCGgZILk9tUKREU3M.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Designed for fast decision making</h2><p>Every interaction focuses on speed and clarity. Users can explore markets, compare prediction opportunities, review changing probabilities, and place predictions through a streamlined flow that minimizes cognitive load during live events.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/FsAf3bIG2OG38sffEogmisHmquw.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Introducing a new way to engage with sports</h2><p>The landing page communicates Sportto's value through a simple narrative turning sports knowledge into interactive predictions. It introduces the platform, explains how it works, and encourages users to start participating with confidence.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/hWygs488DSQaJV4awNznaPkGLc.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>A consistent experience across devices</h2><p>Sportto was designed as a responsive product from the ground up. The experience remains consistent across desktop and mobile, allowing users to discover markets, follow live events, and participate seamlessly wherever they are.</p><h2>My Contribution</h2><ul><li>Led the end-to-end product design across Sportto's web platform, mobile experience, and marketing website.</li><li>Designed the complete prediction journey, from market discovery and live prediction flows to dashboards and responsive interfaces.</li><li>Simplified complex market-based interactions into intuitive experiences that prioritize clarity, speed, and usability.</li><li>Built reusable UI components and scalable design patterns to support rapid product development.</li><li>Collaborated closely with founders and engineers from product discovery through high-fidelity implementation.</li></ul><h2>Outcome</h2><p>Sportto demonstrates how thoughtful product design can transform complex prediction mechanics into an intuitive and engaging sports experience.</p><p>By combining real-time data, streamlined interactions, and responsive design, the platform enables sports fans to participate with confidence while keeping the experience fast, approachable, and enjoyable.</p>"
+    }
+  ]
+}

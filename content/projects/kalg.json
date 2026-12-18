@@ -1,0 +1,86 @@
+{
+  "title": "Kalg - Personalized Weight Loss Program",
+  "order": 1,
+  "draft": false,
+  "card_title": "Kalg",
+  "card_subtitle": "AI Weight Loss Platform",
+  "thumbnail": "/assets/img/FPNrvbUhoF5YVJnAva9leno5U.webp",
+  "client": "Kalg",
+  "year": "2026",
+  "description": "<p>Kalg is a personalized weight loss platform that combines AI-powered nutrition planning, calorie tracking, WhatsApp meal logging, and progress insights into one guided experience. Every program is tailored to the user's lifestyle and health profile, making healthy habits easier to build and maintain.</p>",
+  "tags": [
+    "Product Design",
+    "UX Research",
+    "UI Design",
+    "Dashboard",
+    "Mobile App",
+    "Landing Page",
+    "WhatsApp Experience",
+    "HealthTech",
+    "Design System",
+    "AI"
+  ],
+  "live_url": "https://kalg.ai/",
+  "live_label": "View Live Site",
+  "seo_title": "Kalg - Personalized Weight Loss Program",
+  "blocks": [
+    {
+      "_block": "two-images",
+      "image": "/assets/img/DpgpExsQXbY0LQDpClhBo6Mo.webp",
+      "image_2": "/assets/img/02fkDbKVax1g3IIBSIRN6lOqiQ.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Every journey starts with a personalized program</h2><p>Unlike traditional calorie trackers, Kalg begins with a comprehensive health assessment. Users answer questions about their body metrics, lifestyle, eating habits, and weight goals before receiving a personalized nutrition program.</p><p>The system automatically generates:</p><ul><li>Personalized calorie targets</li><li>Weight projection</li><li>Macro recommendations</li><li>Program intensity</li><li>Weekly milestones</li></ul><p>Every experience is tailored to the individual instead of relying on generic recommendations.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/H6Ptd7V84cypnTSVvgA72olg4kk.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Turning nutrition data into everyday decisions</h2><p>Nutrition data can quickly become overwhelming. The dashboard was designed to surface only the information users need today daily calorie targets, meal progress, remaining calories, and AI-powered insights.</p><p>Rather than displaying endless charts, the interface encourages simple daily actions that help users stay consistent throughout their journey.</p>"
+    },
+    {
+      "_block": "two-images",
+      "image": "/assets/img/SKb6gzothtaAsmF1VpRx9U2sdI0.webp",
+      "image_2": "/assets/img/SKb6gzothtaAsmF1VpRx9U2sdI0.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Tracking meals without friction</h2><p>One of the biggest challenges in calorie tracking is consistency.</p><p>To reduce friction, I designed an intuitive meal logging experience where users can quickly record meals, review nutritional information, and receive instant AI analysis without interrupting their daily routine.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/nKRI6bJEaI89NAztCAiMfYwh9c4.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Logging meals through WhatsApp</h2><p>Instead of asking users to open the app every time they eat, Kalg integrates directly with WhatsApp.</p><p>Users simply send a meal photo or description, and the AI automatically:</p><ul><li>Estimates calories and macros</li><li>Updates the dashboard</li><li>Tracks daily progress</li><li>Provides personalized recommendations</li></ul><p>Using a familiar communication channel significantly reduces the effort required to maintain consistent meal tracking.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/ywq12r2lDG6ZQyj03jiAKqdcUYA.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Staying motivated with visible progress</h2><p>Successful weight loss depends on long-term consistency, not short-term motivation.</p><p>To reinforce healthy habits, I designed progress experiences that visualize:</p><ul><li>Weight projection</li><li>Weekly trends</li><li>BMI improvement</li><li>Nutrition adherence</li><li>Goal completion</li></ul><p>These insights help users understand their progress beyond the number on the scale.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/EARRLrAGfM0DCEjpitT9fF1sqUo.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Designing a clear first impression</h2><p>The landing page communicates Kalg's core value in just a few seconds: a personalized weight loss program powered by AI.</p><p>Rather than emphasizing technical nutrition concepts, the experience focuses on trust, simplicity, and helping users confidently begin their health journey.</p>"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Building a scalable design system</h2><p>To support rapid iteration and future product expansion, I created reusable components and interaction patterns used across the mobile app, landing page, and WhatsApp experience.</p><p>The system improved design consistency and accelerated collaboration with engineers.</p><p>Weight loss is a long-term process. Kalg visualizes progress through weight projections, BMI trends, calorie adherence, and weekly milestones, helping users stay motivated throughout the program.</p>"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>My Contribution</h2><ul><li>Joined the product from day one and led the end-to-end design of Kalg from initial product strategy and MVP to the current production experience.</li><li>Designed the complete user journey, including personalized onboarding, nutrition programs, dashboard, meal logging, progress tracking, and WhatsApp integration.</li><li>Simplified complex nutrition and behavioral concepts into intuitive experiences that support sustainable weight loss.</li><li>Built and evolved a scalable Figma Design System to maintain consistency across mobile, web, and marketing experiences.</li><li>Collaborated closely with product managers, engineers, nutritionists, and business stakeholders throughout the product lifecycle.</li><li><strong>Helped grow Kalg from a 0-user MVP to over 2,000 paid subscribers within its first two months after launch.</strong></li></ul><h2>Outcome</h2><p>Kalg transforms traditional calorie tracking into a personalized weight loss program that combines AI, behavioral design, and familiar communication channels.</p><p>By integrating personalized planning, intelligent nutrition guidance, and WhatsApp-based meal logging, the platform makes healthy habits easier to build and easier to maintain.</p>"
+    }
+  ]
+}

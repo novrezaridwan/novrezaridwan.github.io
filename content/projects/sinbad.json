@@ -1,0 +1,29 @@
+{
+  "title": "Sinbad App - FMCG Ordering Platform",
+  "order": 19,
+  "draft": false,
+  "card_title": "Sinbad",
+  "card_subtitle": "FMCG B2B Commerce Platform",
+  "thumbnail": "/assets/img/igMvhaN15brThsPGrQ8iSRx8HJ4.webp",
+  "client": "Sinbad",
+  "year": "2019 - 2020",
+  "description": "<h2>Sinbad App</h2><p>Sinbad App is a B2B FMCG ordering platform that helps traditional retailers browse products, place orders, and manage purchases digitally. I designed the mobile experience, focusing on intuitive product discovery, seamless ordering, and a scalable interface that simplified procurement for thousands of retailers across Indonesia.</p><h2>Sinbad Agent</h2><p>Sinbad Agent is a mobile application built for field sales representatives to manage customer visits, create orders, and monitor daily sales activities. I designed the end-to-end mobile experience, improving operational efficiency through streamlined workflows optimized for on-the-go usage.</p><h2>Sinbad Seller Center</h2><p>Sinbad Seller Center is a web-based dashboard that enables brands and distributors to manage products, inventory, pricing, and incoming orders. I designed complex data management interfaces that simplified large-scale catalog management while supporting Sinbad's rapid marketplace growth.</p>",
+  "tags": [
+    "Product Design",
+    "Mobile App",
+    "UI Design",
+    "UX Design",
+    "B2B Commerce",
+    "FMCG",
+    "Product Catalog",
+    "Shopping Cart",
+    "Checkout Flow",
+    "Design System",
+    "User Flow",
+    "Prototyping"
+  ],
+  "live_url": "",
+  "live_label": "View Live Site",
+  "seo_title": "Sinbad App - FMCG Ordering Platform",
+  "blocks": []
+}

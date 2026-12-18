@@ -1,0 +1,47 @@
+{
+  "title": "BattlePay - Gaming Marketplace & Digital Top-up Platform",
+  "order": 5,
+  "draft": false,
+  "card_title": "BattlePay • India",
+  "card_subtitle": "Gaming Marketplace & Digital Top-up Platform",
+  "thumbnail": "/assets/img/ueAnbdIBg4pvLhvV35Ip8vco78.webp",
+  "client": "BattlePay • India",
+  "year": "2026",
+  "description": "<p>BattlePay is a gaming marketplace that enables players to purchase game top-ups, memberships, and digital products across multiple titles. I designed the end-to-end experience for both web and mobile, focusing on product discovery, secure checkout, user accounts, and a scalable gaming ecosystem.</p>",
+  "tags": [
+    "Product Design",
+    "Marketplace",
+    "Gaming Platform",
+    "Web App",
+    "Mobile App",
+    "Checkout Experience",
+    "Dashboard",
+    "Design System",
+    "E-commerce"
+  ],
+  "live_url": "https://battlepay.com",
+  "live_label": "View Live Site",
+  "seo_title": "BattlePay - Gaming Marketplace & Digital Top-up Platform",
+  "blocks": [
+    {
+      "_block": "text",
+      "text": "<h2>Discover games effortlessly</h2><p>Designed a modern marketplace that helps gamers quickly discover popular games, featured promotions, and top-up services with intuitive navigation across desktop and mobile.</p>"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Fast and secure purchasing</h2><p>Simplified the purchasing journey with a streamlined checkout flow, multiple payment methods, and clear pricing to reduce friction and improve conversion.</p>"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Membership &amp; Battle Pass</h2><p>Created a dedicated membership experience where users can unlock rewards, monitor progress, and access exclusive gaming benefits through an engaging dashboard.</p>"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Personalized player dashboard</h2><p>Designed a personalized account center that gives players quick access to transaction history, memberships, favorite games, and account settings.</p>"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Responsive experience</h2><p>Built a consistent cross-platform experience that delivers the same seamless journey across desktop and mobile while maintaining a scalable design system.</p><h2>My Contribution</h2><p>Led the end-to-end product design for BattlePay across web and mobile experiences.</p><ul><li>Designed the complete marketplace experience for browsing games, digital products, and memberships.</li><li>Created responsive interfaces for desktop and mobile with a unified design system.</li><li>Simplified the checkout flow to make purchasing faster and more intuitive.</li><li>Designed personalized dashboards for player accounts, memberships, and transaction history.</li><li>Collaborated closely with developers to deliver a scalable and production-ready gaming platform.</li></ul>"
+    }
+  ]
+}

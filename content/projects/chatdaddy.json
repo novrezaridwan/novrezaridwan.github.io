@@ -1,0 +1,49 @@
+{
+  "title": "ChatDaddy - WhatsApp Business Automation Platform",
+  "order": 13,
+  "draft": false,
+  "card_title": "ChatDaddy • Hong Kong",
+  "card_subtitle": "WhatsApp CRM & Business Automation Platform",
+  "thumbnail": "/assets/img/GFJKo85rfNthu7s5shlSb0gvFg.webp",
+  "client": "ChatDaddy • Hong Kong",
+  "year": "2021 - 2022",
+  "description": "<p>ChatDaddy is a customer engagement platform that helps businesses manage sales, support, and marketing conversations across WhatsApp from a single workspace. The platform combines shared inboxes, CRM, automation, chatbot workflows, campaign management, and customer data into one scalable solution for growing teams. ChatDaddy positions itself as an AI-powered messaging platform supporting WhatsApp and other messaging channels with shared inboxes, CRM, automation, marketing, and workflow tools.</p>",
+  "tags": [
+    "UI/UX Design",
+    "SaaS Platform",
+    "CRM Dashboard",
+    "WhatsApp Automation",
+    "Workflow Builder",
+    "Design System",
+    "Prototyping"
+  ],
+  "live_url": "",
+  "live_label": "View Live Site",
+  "seo_title": "ChatDaddy - WhatsApp Business Automation Platform",
+  "blocks": [
+    {
+      "_block": "image",
+      "image": "/assets/img/gqcTkUm6fvApMDvqEoftB07lY.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Powering customer communication at scale</h2><p>ChatDaddy was built to help businesses centralize customer conversations and automate repetitive communication workflows. From marketing campaigns and lead generation to customer support and CRM, the platform provides everything teams need to manage the entire customer journey from a single dashboard.</p>"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Making customer conversations easier to manage</h2><p>The shared inbox was designed to help support teams handle high volumes of WhatsApp conversations without losing context. Customer profiles, conversation history, assignments, tags, and quick actions are surfaced alongside every chat, allowing agents to respond faster and collaborate seamlessly.</p>"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Automating repetitive business workflows</h2><p>One of the core challenges was simplifying automation for non-technical users. I designed an intuitive workflow builder that allows businesses to create automated customer journeys using triggers, conditions, and actions without writing code.</p>"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Helping businesses communicate at scale</h2><p>Beyond customer support, the platform enables marketing teams to schedule campaigns, send broadcasts, segment audiences, and monitor message performance from a unified dashboard. The experience was designed to make large-scale communication feel structured and manageable.</p>"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Built for growing teams</h2><p>The platform supports multiple business roles, including administrators, managers, and support agents. Permission management, team collaboration, analytics, and operational dashboards help organizations scale customer communication while maintaining visibility across every interaction.</p><h2>My Contribution</h2><ul><li>Designed key product experiences across the WhatsApp CRM platform, including the shared inbox, customer management, workflow automation, campaign management, and administrative dashboards.</li><li>Simplified complex business processes into intuitive interfaces that reduced operational complexity for customer support and marketing teams.</li><li>Created reusable UI components and scalable design patterns to maintain consistency across the platform.</li><li>Worked closely with product managers and engineers to translate business requirements into production-ready SaaS experiences.</li><li>Contributed to improving usability across a growing enterprise platform serving businesses throughout Southeast Asia.</li></ul><h2>Outcome</h2><p>ChatDaddy strengthened my experience designing enterprise SaaS products where usability, scalability, and operational efficiency are equally important. By transforming complex CRM and automation workflows into intuitive user experiences, the platform enables businesses to manage customer communication more effectively while supporting collaboration across growing teams.</p>"
+    }
+  ]
+}

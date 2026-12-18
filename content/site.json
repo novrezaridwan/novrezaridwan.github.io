@@ -1,0 +1,171 @@
+{
+  "name": "Novreza Ridwansyah",
+  "role": "Product Designer",
+  "avatar": "/assets/img/HrBrXZP824v2OrCBKDkXSDmDoqY.webp",
+  "email": "novrezaridwansyah@gmail.com",
+  "whatsapp": "https://wa.me/081391348319",
+  "instagram": "https://www.instagram.com/novrezaridwan/",
+  "linkedin": "https://www.linkedin.com/in/novreza-ridwansyah-096b38ba",
+  "location": "Indonesia",
+  "seo_title": "Novreza - Product Designer 7Y+ Exp",
+  "seo_description": "Novreza — Product Designer with 7+ years of experience crafting user-centric digital products for startups and businesses worldwide.",
+  "hero": {
+    "badge": "Open to New Opportunities",
+    "show_badge": true,
+    "title_gray": "Designing",
+    "title_black": "that people love.",
+    "lead_bold": "I'm a Product Designer with 7+ years of experience,",
+    "lead_rest": "including 6+ years collaborating with international startups and businesses.",
+    "button": "Get in Touch"
+  },
+  "logos": [
+    "/assets/img/HKpObICaJgWPKOutyvAgFKTlVU.webp",
+    "/assets/img/LyF3mlJk8Z9cC5WuY3klho2yf8.webp",
+    "/assets/img/Qe2rXIdBFP9S2Zwi0RZake4SbM.webp",
+    "/assets/img/7TvYDI3eWoc4s0AQv5X7bhTTVM.webp",
+    "/assets/img/Rm3dbs4Fj6gYgbWUgYooKETzC1Q.webp",
+    "/assets/img/EDiFzLECecqyOnYC3ty7keCh8.webp",
+    "/assets/img/Vn5iLV9NqnZ3vp4eWisSDgkCc.webp",
+    "/assets/img/9ZBKgVQrhhZdyl0EoKKmaw63EIc.webp",
+    "/assets/img/Kjx37mZPwB7xj7X8nYIgee09gQ.webp",
+    "/assets/img/HTxYlUq0wl8c9YJboLWSdO6w.webp"
+  ],
+  "latest": {
+    "title": "Latest Projects",
+    "projects": [
+      "kalg",
+      "houp",
+      "tiptip",
+      "umma"
+    ],
+    "view_all": "View all my projects"
+  },
+  "services": {
+    "title_gray": "Designing products",
+    "title_black": "that simplify complexity.",
+    "stack_title": "My design stack",
+    "tools": [
+      "figma",
+      "framer",
+      "trello",
+      "jira",
+      "notion",
+      "chatgpt",
+      "claude"
+    ],
+    "items": [
+      {
+        "icon": "strategy",
+        "label": "Product Strategy"
+      },
+      {
+        "icon": "e2e",
+        "label": "End-to-End Product Design"
+      },
+      {
+        "icon": "ai",
+        "label": "AI Product Experiences"
+      },
+      {
+        "icon": "dashboard",
+        "label": "Dashboard & Data Visualization"
+      },
+      {
+        "icon": "mobile",
+        "label": "Mobile & Web Applications"
+      },
+      {
+        "icon": "design-system",
+        "label": "Design Systems"
+      }
+    ]
+  },
+  "about": {
+    "title_gray": "Designing products that",
+    "title_black": "simplify complex experiences.",
+    "photo": "/assets/img/EC31V0wT4RjqcfOUehJSRGt3XEs.webp",
+    "history_title": "My work history",
+    "jobs": [
+      {
+        "company": "houp",
+        "role": "Senior Product Designer",
+        "years": "2025 – Present"
+      },
+      {
+        "company": "TipTip Indonesia",
+        "role": "Senior Product Designer",
+        "years": "2022 – 2025"
+      },
+      {
+        "company": "Umma Indonesia",
+        "role": "UI/UX Designer",
+        "years": "2020 – 2022"
+      }
+    ],
+    "bio": [
+      {
+        "bold": "I’m a Product Designer with 7+ years of experience,",
+        "rest": "including 6+ years working with international clients through freelance and product collaborations. Based in Indonesia, I've designed digital products across AI, HealthTech, FinTech, SaaS, and consumer applications, transforming complex workflows into intuitive user experiences."
+      },
+      {
+        "bold": "I design products from strategy to execution -",
+        "rest": "covering research, user flows, wireframes, high-fidelity interfaces, design systems, and developer handoff. I've worked closely with product managers, engineers, doctors, and business stakeholders to bring ideas from concept to launch."
+      },
+      {
+        "bold": "I believe great products aren't defined by the number of features they have, but by how simple they feel to use.",
+        "rest": "Whether I'm designing AI-powered health platforms, fintech dashboards, or SaaS products, my goal is always to reduce complexity and create experiences people genuinely enjoy using."
+      }
+    ]
+  },
+  "trusted": {
+    "label": "Trusted by",
+    "label_bold": "many"
+  },
+  "projects_page": {
+    "title": "My most recent work",
+    "subtitle": "No fluff, just hard-hitting design projects.",
+    "seo_title": "Work - Novreza - Product Designer 7Y+ Exp"
+  },
+  "cta": {
+    "line_gray": "Interested in working together?",
+    "line_black": "Let's build something meaningful.",
+    "button": "→ Get in Touch"
+  },
+  "more_projects": {
+    "title": "More Projects",
+    "placeholder_gray": "Got a cool idea?",
+    "placeholder_black": "This spot is waiting for your success story."
+  },
+  "footer": {
+    "lets": "Lets",
+    "words": [
+      "design",
+      "build",
+      "create"
+    ],
+    "line_gray": "the next great product.",
+    "copyright": "© 2026 Novreza Ridwansyah",
+    "big_word": "NOVREZA"
+  },
+  "speak": {
+    "title": "Speak to me",
+    "subtitle": "Email or book a call"
+  },
+  "contact_panel": {
+    "title": "Request a quote",
+    "subtitle": "Fill out the form below or",
+    "call_link": "book a call.",
+    "name_label": "Name",
+    "email_label": "Email",
+    "message_label": "Send a message or describe your project",
+    "button": "Send Message",
+    "note": "By submitting this form, you agree to the",
+    "note_bold": "Privacy Policy.",
+    "formspree_id": ""
+  },
+  "not_found": {
+    "title": "Oops! Wrong turn.",
+    "text": "The page you are looking for could not be found.",
+    "button": "Back Home"
+  }
+}

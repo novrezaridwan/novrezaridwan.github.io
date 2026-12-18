@@ -1,0 +1,50 @@
+{
+  "title": "Umma - Indonesia's Digital Muslim Lifestyle Platform",
+  "order": 4,
+  "draft": false,
+  "card_title": "Umma Indonesia • 10M+ DAU",
+  "card_subtitle": "Muslim Community Platform",
+  "thumbnail": "/assets/img/5J1CiLWOlqF28SdKtULvkVb8snY.webp",
+  "client": "Umma Indonesia • 10M+ DAU",
+  "year": "2020–2022",
+  "description": "<p>Umma is an all-in-one digital platform that supports the daily spiritual lives of Muslims through prayer reminders, Quran, Islamic content, community features, and financial services. As the sole Product Designer, I worked closely with three Product Managers to design and continuously improve the core mobile experience.</p>",
+  "tags": [
+    "Product Design",
+    "Mobile App Design",
+    "User Research",
+    "UX Design",
+    "Design System",
+    "Prototyping"
+  ],
+  "live_url": "https://play.google.com/store/apps/details?id=com.muslim.android&hl=id",
+  "live_label": "View Live Site",
+  "seo_title": "Umma - Indonesia's Digital Muslim Lifestyle Platform",
+  "blocks": [
+    {
+      "_block": "two-images",
+      "image": "/assets/img/ZOOcXeCNh8Ov7uwpx280H0WpdU.webp",
+      "image_2": "/assets/img/RkVq3PhwtbBvAVm0yqmwoISlE.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>One app for everyday Muslim needs</h2><p>Rather than building a single-purpose application, Umma brings together essential daily experiences into one platform—from prayer schedules and Quran reading to Islamic content, community discussions, and donations.</p><p>The challenge was creating an experience that remained simple despite serving multiple user needs.</p>"
+    },
+    {
+      "_block": "two-images",
+      "image": "/assets/img/RsKUcmQmJhzTgBebJ5cTCnlt2Q.webp",
+      "image_2": "/assets/img/ejApcrCZCyKmNCUvWzvm61qnuA.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Supporting daily spiritual habits</h2><p>I designed core religious experiences including accurate prayer schedules, adhan notifications, Quran reading, Qibla direction, and daily duas.</p><p>These features were designed to become part of users' daily routines while remaining accessible for users of different ages and backgrounds.</p>"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Increasing engagement through personalized content</h2><p>Beyond worship tools, Umma provides Islamic videos, podcasts, articles, and community discussions.</p><p>I designed content discovery experiences that help users easily explore relevant content while encouraging long-term engagement within the platform.</p>"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>My Contribution</h2><ul><li>Served as the sole Product Designer, collaborating with three Product Managers across multiple product initiatives.</li><li>Led the end-to-end design process, from user research and wireframing to high-fidelity UI and developer handoff.</li><li>Designed and optimized core experiences including Home, Prayer, Quran, Content, Community, Marketplace, and Financial Services.</li><li>Built and maintained reusable component libraries and design systems in Figma, Sketch, and Zeplin.</li><li>Conducted usability testing and continuously iterated on the product using user feedback and analytics.</li><li><strong>Helped grow the platform to more than 10,000 daily active users through continuous product improvements.</strong></li></ul><h2>Outcome</h2><p>Designing Umma strengthened my experience in creating high-scale consumer products that balance multiple user needs within a single ecosystem.</p><p>The project reinforced the importance of designing for habit formation, content discovery, accessibility, and long-term engagement while maintaining a simple and intuitive experience.</p>"
+    }
+  ]
+}

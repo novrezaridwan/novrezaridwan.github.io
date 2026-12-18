@@ -1,0 +1,61 @@
+{
+  "title": "Escrowly - Secure Crypto Escrow Platform",
+  "order": 6,
+  "draft": false,
+  "card_title": "Escrowly • US",
+  "card_subtitle": "Blockchain-based P2P Escrow Platform",
+  "thumbnail": "/assets/img/UJIs4zumrCX9MGEEal9RJQBRE4.webp",
+  "client": "Escrowly • US",
+  "year": "2024",
+  "description": "<p>Escrowly is a blockchain-powered escrow platform that enables buyers and sellers to complete high-value crypto transactions securely. By combining smart contracts, dispute management, and multi-network support, the platform removes the need for traditional intermediaries while maintaining trust throughout every transaction.</p>",
+  "tags": [
+    "Product Design",
+    "Web App",
+    "Mobile App",
+    "Dashboard",
+    "Transaction Flow",
+    "Smart Contract UX",
+    "Design System"
+  ],
+  "live_url": "https://escrowly.com/",
+  "live_label": "View Live Site",
+  "seo_title": "Escrowly - Secure Crypto Escrow Platform",
+  "blocks": [
+    {
+      "_block": "two-images",
+      "image": "/assets/img/nkDH85NsFcgMBQJCUKL488Hdqk.webp",
+      "image_2": "/assets/img/Gc0TY2rDLeeCpy04hjLLTm4LSTs.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Designing trust for high-value transactions</h2><p>Escrowly isn't just another crypto wallet. Every interaction is designed to build confidence between buyers and sellers throughout the escrow journey.</p><p>The desktop platform provides complete visibility into transaction status, escrow milestones, payment confirmation, and dispute management while keeping blockchain complexity behind the scenes.</p>"
+    },
+    {
+      "_block": "two-images",
+      "image": "/assets/img/zXDLDeVPBtRXLqPorPNYgwtaAc.webp",
+      "image_2": "/assets/img/2NRiq1QUWNjRtE1fKxZ5baYAps.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Bringing escrow to mobile</h2><p>Managing secure transactions shouldn't require users to stay behind a desktop.</p><p>The mobile experience enables users to create transactions, monitor escrow progress, manage digital assets, and receive real-time updates from anywhere. Every interaction was designed to prioritize clarity, speed, and confidence for high-value transactions.</p>"
+    },
+    {
+      "_block": "two-images",
+      "image": "/assets/img/XSplXgCO2Ew0VsoFKLOZMy8jYA0.webp",
+      "image_2": "/assets/img/9ZrqaiKr74ymlqOdmJhnU0hcTM.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Simplifying the escrow creation process</h2><p>Creating an escrow agreement requires defining transaction details, inspection periods, payment conditions, and both buyer and seller information.</p><p>Rather than presenting everything at once, I designed a guided step-by-step flow that progressively reveals information, helping users complete complex transactions with minimal cognitive load while reducing input errors.</p>"
+    },
+    {
+      "_block": "two-images",
+      "image": "/assets/img/js64uWWxZsqpghy8SxAJHeyTJw.webp",
+      "image_2": "/assets/img/ccUAgeofnexkNLBNJoQQqhwvjsM.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Making crypto payments feel familiar</h2><p>Depositing cryptocurrency can feel intimidating, especially for users unfamiliar with blockchain networks and wallet addresses.</p><p>The wallet experience focuses on clear balances, supported assets, QR-based deposits, and transparent transaction details to make funding an escrow as intuitive as using a traditional digital wallet.</p><h2>A transparent transaction journey</h2><p>Trust isn't built through interfaces alone it comes from helping users understand exactly where they are in the process.</p><p>The escrow experience follows a structured workflow that guides both buyers and sellers from agreement to payment release, ensuring each party understands their responsibilities before moving to the next stage.</p><p><strong>Transaction Flow</strong></p><p>Agreement → Funding → Delivery → Inspection → Fund Release</p><h2>My Contribution</h2><ul><li>Joined Escrowly during the early product stage and led the end-to-end design across web and mobile experiences.</li><li>Designed the complete escrow workflow, from transaction creation and funding to inspection, dispute resolution, and payment release.</li><li>Simplified complex blockchain and smart contract processes into intuitive experiences for buyers and sellers.</li><li>Built reusable components and scalable design patterns to support faster product development.</li><li>Collaborated closely with founders and engineers to translate blockchain logic into production-ready interfaces.</li></ul><h2>Outcome</h2><p>Escrowly demonstrates how thoughtful product design can make blockchain technology approachable without compromising security or trust.</p><p>By simplifying complex escrow workflows into intuitive user experiences, the platform enables buyers and sellers to complete high-value crypto transactions with greater confidence.</p>"
+    }
+  ]
+}

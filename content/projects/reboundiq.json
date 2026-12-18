@@ -1,0 +1,78 @@
+{
+  "title": "ReboundIQ – AI Turnaround & Restructuring Platform",
+  "order": 10,
+  "draft": false,
+  "card_title": "Rebound IQ • Australia",
+  "card_subtitle": "AI Turnaround & Restructuring Advisory Platform",
+  "thumbnail": "/assets/img/zCx9AfoBZAoLAMoBcSiKQ6gyeI.webp",
+  "client": "Rebound IQ • Australia",
+  "year": "2025",
+  "description": "<p>ReboundIQ is an AI-powered platform designed for business advisors to streamline turnaround and restructuring engagements. I designed the marketing website and core product experience, helping advisors generate financial models, strategic plans, creditor reports, and AI-assisted business analyses through a conversational interface. The platform combines AI with expert advisory workflows to deliver faster, more consistent outcomes for SME clients.</p>",
+  "tags": [
+    "Product Design",
+    "Landing Page Design",
+    "SaaS Platform",
+    "AI Assistant",
+    "Conversational AI",
+    "Financial Analysis",
+    "Strategic Planning",
+    "Dashboard Design",
+    "UX Design",
+    "UI Design",
+    "Responsive Web Design",
+    "Design System"
+  ],
+  "live_url": "",
+  "live_label": "View Live Site",
+  "seo_title": "ReboundIQ – AI Turnaround & Restructuring Platform",
+  "blocks": [
+    {
+      "_block": "image",
+      "image": "/assets/img/zCx9AfoBZAoLAMoBcSiKQ6gyeI.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Introducing ReboundIQ</h2><p>Designed a modern marketing website to introduce ReboundIQ—an AI-powered turnaround and restructuring platform. The landing page communicates complex financial workflows through clear messaging, product storytelling, and conversion-focused design.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/lyjmHdwozpiQKN76Pbk0DhLqA.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>A conversational AI workspace</h2><p>The platform combines conversational AI with financial advisory workflows, allowing business advisors to generate restructuring plans, financial models, strategic recommendations, and client-ready reports from a single workspace.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/Wg74WJz9wYByhecu005XQMUtso.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Guided analysis through conversation</h2><p>Instead of navigating complex software, advisors interact with ReboundIQ through a conversational interface. AI asks contextual questions, gathers business information, and guides users through restructuring analysis step by step.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/AOLkCv9tBVK9bWvc0FaUW0fA9UY.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Transform analysis into actionable reports</h2><p>AI-generated recommendations are presented in structured reports that summarize business challenges, improvement opportunities, and restructuring strategies, making insights easier to review and share.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/IqE9UUg9J9NDGhlsba6UCUa3XrM.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Financial modelling made faster</h2><p>Designed tools that help advisors build financial models, compare scenarios, and evaluate restructuring strategies with AI-assisted calculations, reducing manual effort while maintaining clarity.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/9QfOxOYPwFfK5tcZ8rIQsaE1hs.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Explaining complex products simply</h2><p>Designed supporting marketing pages that communicate ReboundIQ's capabilities, AI workflow, and advisor benefits through a clean visual hierarchy and conversion-focused layouts.</p><h2>Designed for trust and conversion</h2><p>Created reusable landing page sections including feature highlights, AI workflow explanations, and call-to-action blocks to increase clarity and encourage product adoption.</p><h2>Outcome</h2><ul><li>Designed both the marketing website and AI product experience.</li><li>Simplified complex turnaround and restructuring workflows into intuitive interfaces.</li><li>Built scalable UI patterns for AI conversations, financial analysis, and reporting.</li><li>Collaborated closely with founders and developers from concept to implementation.</li></ul>"
+    }
+  ]
+}

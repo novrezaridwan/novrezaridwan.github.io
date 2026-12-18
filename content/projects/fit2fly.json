@@ -1,0 +1,67 @@
+{
+  "title": "Fit2Fly - Medical Clearance & Passenger Assistance",
+  "order": 7,
+  "draft": false,
+  "card_title": "Fit2Fly • Australia",
+  "card_subtitle": "Aviation Healthcare SaaS • Airline Accessibility & Medical Clearance Platform",
+  "thumbnail": "/assets/img/xn9wzsA10ukUem1pkFwpFDiWxHQ.webp",
+  "client": "Fit2Fly • Australia",
+  "year": "2025",
+  "description": "<p>Fit2Fly is an aviation healthcare platform that helps airlines manage medical clearance, accessibility requests, and passenger assistance before travel. I designed end-to-end experiences across multiple products, including passenger flows, doctor assessments, airline CSR dashboards, and travel support management—making complex aviation workflows easier, safer, and more efficient.</p>",
+  "tags": [
+    "Product Design",
+    "UX Research",
+    "Mobile App",
+    "Web App",
+    "Dashboard",
+    "Design System",
+    "AI",
+    "Healthcare",
+    "Accessibility"
+  ],
+  "live_url": "",
+  "live_label": "View Live Site",
+  "seo_title": "Fit2Fly - Medical Clearance & Passenger Assistance",
+  "blocks": [
+    {
+      "_block": "two-images",
+      "image": "/assets/img/2HxHNav8Ci0CQHSopPnAdHvGUY.webp",
+      "image_2": "/assets/img/zN0oovLeHSj6qEUsr2HX4X3IAo.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>One platform for every travel assistance journey</h2><p>Passengers can easily begin the right journey based on their individual needs, from medical clearance and pregnancy requests to accessibility support. Instead of navigating disconnected airline processes, everything starts from one unified experience.</p>"
+    },
+    {
+      "_block": "two-images",
+      "image": "/assets/img/4YiSbBuIjM8j2TpGrrM8p4HPi4Y.webp",
+      "image_2": "/assets/img/67km4cODMIW30D6HYjAZGUyY.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Personalized forms that adapt to every passenger</h2><p>Rather than using one generic application, I designed adaptive questionnaires that change based on each passenger's accessibility requirements. This reduces unnecessary questions while collecting structured information for airline teams.</p>"
+    },
+    {
+      "_block": "two-images",
+      "image": "/assets/img/TWLr9azkARXzmfdSSDbz0Uijsu0.webp",
+      "image_2": "/assets/img/xoIKYVcNteF5n2DFZqBnYq8PbX8.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Transforming complex medical reviews into guided workflows</h2><p>Doctors complete structured medical assessments through step-by-step clinical workflows covering medical conditions, oxygen requirements, assistance needs, and final travel approval.</p>"
+    },
+    {
+      "_block": "two-images",
+      "image": "/assets/img/AC7aVaIV7kGwFF1TGXGUWmftw.webp",
+      "image_2": "/assets/img/4ufwfKvF4SaP3A7l7cibYFI2I0Y.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Helping airline teams review cases faster</h2><p>Customer service teams can monitor every passenger request, review medical information, track approval status, and coordinate follow-ups from one operational dashboard.</p>"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Connecting passengers, doctors, and airlines in one ecosystem</h2><p>Fit2Fly connects every stakeholder involved in medical travel assistance. Information flows seamlessly from passengers to healthcare professionals and airline operations, eliminating fragmented communication throughout the approval process.</p><h2>Building a scalable design system</h2><p>To support multiple user roles and complex workflows, I created reusable components, standardized interaction patterns, and accessible UI foundations that accelerated product development while maintaining consistency across the platform.</p><h2>My Contribution</h2><p>Led end-to-end product design across passenger, doctor, and airline experiences.</p><ul><li>Designed adaptive accessibility and travel support workflows.</li><li>Built multi-step medical clearance experiences for healthcare professionals.</li><li>Designed operational dashboards for airline customer service teams.</li><li>Created reusable design systems supporting scalable product development.</li><li>Collaborated closely with founders, healthcare professionals, and engineers from discovery to implementation.</li></ul><h2>Outcome</h2><p>Fit2Fly simplifies aviation healthcare by bringing passenger requests, clinical reviews, and airline operations into one connected platform. The result is a faster, clearer, and more accessible experience for everyone involved in the journey.</p>"
+    }
+  ]
+}

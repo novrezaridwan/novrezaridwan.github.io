@@ -1,0 +1,76 @@
+{
+  "title": "Spendoo - AI Expense Tracker",
+  "order": 9,
+  "draft": false,
+  "card_title": "Spendoo",
+  "card_subtitle": "AI Conversational Expense Tracker",
+  "thumbnail": "/assets/img/l5BK2S2Dbvmx6Su4QkYEk987tk.webp",
+  "client": "Spendoo",
+  "year": "2025",
+  "description": "<p>Spendoo is an AI-powered personal finance app that makes expense tracking as easy as chatting. Instead of manually filling forms, users can log expenses using natural language, voice, or receipt photos while AI automatically categorizes transactions, generates insights, and forecasts future spending.</p>",
+  "tags": [
+    "Product Design",
+    "Mobile App",
+    "AI Experience",
+    "Dashboard",
+    "Personal Finance",
+    "UX Research",
+    "Design System"
+  ],
+  "live_url": "",
+  "live_label": "View Live Site",
+  "seo_title": "Spendoo - AI Expense Tracker",
+  "blocks": [
+    {
+      "_block": "two-images",
+      "image": "/assets/img/2tcRU3Mcqp2PIDjLP2WbKoUeh4.webp",
+      "image_2": "/assets/img/kOz2l6j65O4ml0W03Zbg2YQTMeQ.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Simple AI-powered onboarding</h2><p>Configure currency, monthly budget, and spending categories before chatting naturally with the AI expense assistant.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/itbpSs27NF0NyITrlVbeR31Dbv8.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Turn conversations into expense records</h2><p>Users simply describe purchases using natural language. Spendoo automatically identifies multiple transactions, categorizes expenses, and generates structured records ready for review.</p>"
+    },
+    {
+      "_block": "two-images",
+      "image": "/assets/img/yw72gVuSrT8YQYE6mOVP2oh6DA.webp",
+      "image_2": "/assets/img/ywz5fyysblGpFG2Sb6kekYU.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Review before saving</h2><p>AI-generated expenses remain editable, allowing users to adjust titles, categories, merchants, or amounts before saving each transaction.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/1DkvRwT5hCXWr2SFTicvwJziIA.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Scan receipts with AI</h2><p>Spendoo extracts transaction information from receipts and images automatically, reducing manual entry while keeping expenses accurate and organized.</p>"
+    },
+    {
+      "_block": "two-images",
+      "image": "/assets/img/HDE1WiKWb124XdmaTLabBBF0.webp",
+      "image_2": "/assets/img/HEPXByYjAuXVeMOxXpGt82CWWE.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Understand spending habits</h2><p>Visual summaries highlight spending trends, category distribution, daily averages, and remaining budget to help users monitor their financial health.</p>"
+    },
+    {
+      "_block": "image",
+      "image": "/assets/img/DEcQedOVjDAeRl3Z7Nr0r1Y328.webp"
+    },
+    {
+      "_block": "text",
+      "text": "<h2>Ask your finances anything</h2><p>Users can ask questions in natural language, receive AI-powered forecasts, analyze spending patterns, and get personalized recommendations to stay on budget.</p><h2>My Contribution</h2><ul><li>Product Design</li><li>UX Research</li><li>AI Conversation Design</li><li>Mobile App Design</li><li>Interaction Design</li><li>Design System</li><li>Prototyping</li></ul><h2>Outcome</h2><p>Designed an end-to-end conversational expense tracking experience that combines AI-powered transaction recognition, receipt scanning, financial insights, and forecasting into one seamless mobile product.</p>"
+    }
+  ]
+}
