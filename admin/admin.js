@@ -7,7 +7,7 @@
 import { createRenderer, publicProjects } from '../src/render.js';
 
 // ------------------------------------------------------------------ config
-const CFG = { owner: 'novrezaridwan', repo: 'novrezaridwansyah.github.io', branch: 'main' };
+const CFG = { owner: 'novrezaridwan', repo: 'novrezaridwan.github.io', branch: 'main' };
 const API = 'https://api.github.com';
 const REPO = `/repos/${CFG.owner}/${CFG.repo}`;
 const SITE_BASE = location.pathname.replace(/admin\/(index\.html)?$/, '') || '/';

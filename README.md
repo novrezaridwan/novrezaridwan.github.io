@@ -2,8 +2,8 @@
 
 Website portfolio tanpa Framer: HTML/CSS/JS murni, online di **GitHub Pages**, dan diedit lewat **Portfolio Studio**, CMS buatan sendiri yang menampilkan preview langsung.
 
-- Website: https://novrezaridwan.github.io/novrezaridwansyah.github.io/
-- Studio (CMS): https://novrezaridwan.github.io/novrezaridwansyah.github.io/admin/
+- Website: https://novrezaridwan.github.io/
+- Studio (CMS): https://novrezaridwan.github.io/admin/
 
 ```
 content/site.json            ← teks Home, link, logo, footer, panel Contact, dll.
@@ -26,7 +26,7 @@ admin/                       ← Portfolio Studio
 2. Klik link **GitHub → New fine-grained token**, lalu isi:
    - **Token name:** `Portfolio Studio`
    - **Expiration:** pilih sesuai kebutuhan (misalnya 1 tahun)
-   - **Repository access:** *Only select repositories* → `novrezaridwansyah.github.io`
+   - **Repository access:** *Only select repositories* → `novrezaridwan.github.io`
    - **Permissions → Repository permissions:**
      - **Contents:** *Read and write*
      - **Actions:** *Read-only* (untuk status deploy)
