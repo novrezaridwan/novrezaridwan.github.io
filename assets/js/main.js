@@ -258,3 +258,13 @@
     document.documentElement.addEventListener('mouseleave', function () { c.classList.remove('live'); });
   }
 })();
+
+/* video sound toggle */
+document.addEventListener('click', function (e) {
+  var b = e.target.closest && e.target.closest('.vsnd'); if (!b) return;
+  var v = b.parentNode.querySelector('video'); if (!v) return;
+  v.muted = !v.muted; if (!v.muted) { try { v.currentTime = 0; } catch (_) {} v.play(); }
+  b.classList.toggle('is-on', !v.muted);
+  b.setAttribute('aria-label', v.muted ? 'Turn sound on' : 'Turn sound off');
+  b.querySelector('span').textContent = v.muted ? 'Sound on' : 'Mute';
+});

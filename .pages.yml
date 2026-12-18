@@ -110,6 +110,9 @@ content:
               - name: poster
                 label: Poster image (optional)
                 type: image
+              - name: sound
+                label: Show "Sound on" button
+                type: boolean
               - name: url
                 label: Or a YouTube / Vimeo / Loom link
                 type: string

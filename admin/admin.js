@@ -719,7 +719,7 @@ function blocksField(blocks, onChange) {
         h('button', { type: 'button', class: mode === 'file' ? 'on' : '', style: { width: 'auto', padding: '0 10px' }, onclick: () => { b._mode = 'file'; delete b.url; emit(true); } }, 'Upload MP4'),
         h('button', { type: 'button', class: mode === 'link' ? 'on' : '', style: { width: 'auto', padding: '0 10px' }, onclick: () => { b._mode = 'link'; delete b.video; delete b.poster; b.url = b.url || ''; emit(true); } }, 'YouTube / Vimeo / Loom link'));
       const parts = [seg];
-      if (mode === 'file' && b._mode !== 'link') parts.push(local({ k: 'video', t: 'video', label: 'Video file', hint: 'Plays muted and loops, like an image. Keep it short (10–20 s) and under ~10 MB.' }), local({ k: 'poster', t: 'image', label: 'Poster image (optional)', hint: 'Shown while the video loads.' }));
+      if (mode === 'file' && b._mode !== 'link') parts.push(local({ k: 'video', t: 'video', label: 'Video file', hint: 'Plays muted and loops, like an image. Keep it short (10–20 s) and under ~10 MB.' }), local({ k: 'poster', t: 'image', label: 'Poster image (optional)', hint: 'Shown while the video loads.' }), local({ k: 'sound', t: 'toggle', label: 'Show “Sound on” button (for videos with music/voice)' }));
       else parts.push(local({ k: 'url', t: 'text', label: 'Video link', ph: 'https://www.youtube.com/watch?v=…' }));
       parts.push(local({ k: 'caption', t: 'text', label: 'Caption (optional)' }));
       return parts;

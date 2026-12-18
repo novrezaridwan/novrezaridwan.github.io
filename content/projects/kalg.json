@@ -51,6 +51,13 @@
       "text": "<h2>Tracking meals without friction</h2><p>One of the biggest challenges in calorie tracking is consistency.</p><p>To reduce friction, I designed an intuitive meal logging experience where users can quickly record meals, review nutritional information, and receive instant AI analysis without interrupting their daily routine.</p>"
     },
     {
+      "_block": "video",
+      "video": "/assets/video/kalg-promo.mp4",
+      "poster": "/assets/img/kalg-promo-poster.webp",
+      "sound": true,
+      "caption": ""
+    },
+    {
       "_block": "image",
       "image": "/assets/img/nKRI6bJEaI89NAztCAiMfYwh9c4.webp"
     },

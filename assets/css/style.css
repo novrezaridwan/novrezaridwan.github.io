@@ -285,6 +285,13 @@ footer .soc a{background:#fff;color:#000}
 .irow img{width:100%;height:auto;border-radius:16px;object-fit:cover;background:#f0f0f3}
 .vrow{margin:0}
 .vrow video{display:block;width:100%;height:auto;border-radius:16px;background:#f0f0f3}
+.vrow .vbox{position:relative}
+.vsnd{position:absolute;right:16px;bottom:16px;display:flex;align-items:center;gap:6px;height:36px;padding:0 14px 0 11px;border:0;border-radius:999px;background:rgba(17,17,17,.55);color:#fff;font:500 13px/1 inherit;font-family:inherit;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);cursor:pointer;transition:background .25s,transform .25s}
+.vsnd:hover{background:rgba(17,17,17,.75);transform:scale(1.04)}
+.vsnd svg{width:18px;height:18px}
+.vsnd .on,.vsnd.is-on .off{display:none}
+.vsnd.is-on .on{display:block}
+@media (max-width:809px){.vsnd{right:10px;bottom:10px;height:32px;font-size:12px}}
 .vrow .frame16{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}
 .vrow .frame16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vrow .cap{color:var(--mute);margin-top:12px;text-align:center}

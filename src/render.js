@@ -207,7 +207,8 @@ export function createRenderer({ site, projects, icons, src, size, base = '/' })
     const cap = b.caption ? `<p class="cap t12">${esc(b.caption)}</p>` : '';
     if (b.video) {
       const poster = b.poster ? ` poster="${esc(url(b.poster, pre))}"` : '';
-      return `<figure class="vrow" data-cursor="grow"><video src="${esc(url(b.video, pre))}"${poster} autoplay muted loop playsinline preload="metadata" aria-label="${esc(alt)}"></video>${cap}</figure>`;
+      const snd = b.sound ? `<button type="button" class="vsnd" aria-label="Turn sound on" data-cursor="grow"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="m22 9-6 6M16 9l6 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg><span>Sound on</span></button>` : '';
+      return `<figure class="vrow${b.sound ? ' has-snd' : ''}" data-cursor="grow"><div class="vbox"><video src="${esc(url(b.video, pre))}"${poster} autoplay muted loop playsinline preload="metadata" aria-label="${esc(alt)}"></video>${snd}</div>${cap}</figure>`;
     }
     const e = embedURL(b.url);
     if (e) return `<figure class="vrow embed"><div class="frame16"><iframe src="${esc(e)}" title="${esc(alt)}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>${cap}</figure>`;
