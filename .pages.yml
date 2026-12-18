@@ -16,8 +16,11 @@ content:
     view:
       primary: card_title
       fields: [card_title, card_subtitle, order, draft]
-      sort: order
-      order: asc
+      sort: [order, card_title]
+      search: [card_title, card_subtitle, title]
+      default:
+        sort: order
+        order: asc
     fields:
       - name: card_title
         label: Card title
