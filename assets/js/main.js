@@ -124,6 +124,7 @@
       cur += (target - cur) * (reduce ? 1 : 0.14);
       if (Math.abs(target - cur) < 0.0005) cur = target;
       apply(cur);
+      if (window.__setLanded) window.__setLanded(!from || cur > 0.92);
       requestAnimationFrame(tick);
     })();
 
@@ -132,21 +133,24 @@
       grid.animate([{ opacity: 0, transform: 'translateY(200px) scale(.8)' }, { opacity: 1, transform: 'none' }], { duration: 500, easing: EASE, fill: 'both' });
     }
 
-    // when the grid is reached: thumbnails unfold, titles slide in from the left
-    var revealed = false;
-    var thumbs = cards.map(function (c) { return $('.thumb', c); }), inner = cards.map(function (c) { return $('.thumb .ic', c); }), metas = cards.map(function (c) { return $('.meta', c); });
-    if (!reduce) {
-      thumbs.forEach(function (t) { t.style.transform = 'translateY(-27px) scaleY(.87)'; });
-      inner.forEach(function (t) { t.style.transform = 'translateY(27px) scaleY(1.15)'; });
-      metas.forEach(function (m) { $$('.l,.v', m).forEach(function (x) { x.style.opacity = 0; x.style.transform = 'translateX(-50%)'; }); });
-      var gio = new IntersectionObserver(function (es) {
-        if (revealed || !es[0].isIntersecting) return;
-        revealed = true; gio.disconnect();
-        thumbs.concat(inner).forEach(function (t) { t.style.transition = 'transform .5s ' + EASE; t.style.transform = 'none'; });
-        metas.forEach(function (m) { $$('.l,.v', m).forEach(function (x) { x.style.transition = 'transform .6s ' + EASE + ',opacity .6s ' + EASE; x.style.opacity = 1; x.style.transform = 'none'; }); });
-      }, { threshold: 0.3 });
-      gio.observe(grid);
+    // while the cards sit in the hero only the images show; once they land in the grid
+    // the thumbnails unfold and the titles slide in from the left (reverses when scrolling back up)
+    var thumbs = cards.map(function (c) { return $('.thumb', c); }), inner = cards.map(function (c) { return $('.thumb .ic', c); });
+    var metas = [];
+    cards.forEach(function (c) { $$('.meta .l,.meta .v', c).forEach(function (x) { metas.push(x); }); });
+    var landed = null;
+    function setLanded(on, instant) {
+      if (on === landed) return;
+      landed = on;
+      grid.classList.toggle('air', !on);
+      cards.forEach(function (c) { if (on) c.setAttribute('data-cursor', 'View Project'); else c.removeAttribute('data-cursor'); });
+      var tr = instant || reduce ? 'none' : null;
+      thumbs.forEach(function (t) { t.style.transition = tr || 'transform .5s ' + EASE; t.style.transform = on ? 'none' : 'translateY(-27px) scaleY(.87)'; });
+      inner.forEach(function (t) { t.style.transition = tr || 'transform .5s ' + EASE; t.style.transform = on ? 'none' : 'translateY(27px) scaleY(1.15)'; });
+      metas.forEach(function (x) { x.style.transition = tr || 'transform .6s ' + EASE + ',opacity .6s ' + EASE; x.style.opacity = on ? 1 : 0; x.style.transform = on ? 'none' : 'translateX(-50%)'; });
     }
+    setLanded(!from || cur > 0.92, true);
+    window.__setLanded = setLanded;
   }
 
   /* ---------- footer word cycle ---------- */

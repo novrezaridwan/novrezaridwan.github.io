@@ -21,16 +21,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-node@v4
         with:
-          python-version: "3.12"
+          node-version: 20
       - id: pages
         uses: actions/configure-pages@v5
       - name: Build
         env:
           # "/" for <user>.github.io or a custom domain, "/<repo>/" for project sites
           BASE_PATH: ${{ steps.pages.outputs.base_path }}/
-        run: python3 build.py
+        run: node build.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

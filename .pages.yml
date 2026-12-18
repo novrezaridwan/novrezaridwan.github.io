@@ -101,6 +101,21 @@ content:
               - name: image_2
                 label: Right image
                 type: image
+          - name: video
+            label: Video
+            fields:
+              - name: video
+                label: Video file (MP4, plays muted on loop)
+                type: file
+              - name: poster
+                label: Poster image (optional)
+                type: image
+              - name: url
+                label: Or a YouTube / Vimeo / Loom link
+                type: string
+              - name: caption
+                label: Caption (optional)
+                type: string
 
   # ------------------------------------------------------------------ site & home
   - name: site
