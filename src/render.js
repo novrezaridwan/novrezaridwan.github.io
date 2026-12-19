@@ -89,7 +89,9 @@ export function createRenderer({ site, projects, icons, src, size, base = '/' })
   // ---------------------------------------------------------------- layout
   function head(title, pre, desc, og) {
     desc = desc || S.seo_description || '';
-    const ogimg = og ? `\n<meta property="og:image" content="${esc(url(og, pre))}">` : '';
+    og = og || S.share_image;
+    const abs = (v) => S.site_url ? S.site_url.replace(/\/+$/, '') + '/' + norm(v) : url(v, pre);
+    const ogimg = og ? `\n<meta property="og:image" content="${esc(abs(og))}">\n<meta name="twitter:card" content="summary_large_image">` : '';
     return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -290,7 +292,7 @@ ${latest}
 ${trusted(pre)}
 </div>
 `;
-    return head(S.seo_title, pre, null, S.avatar) + nav(pre) + body + footer(pre);
+    return head(S.seo_title, pre, null, S.share_image || S.avatar) + nav(pre) + body + footer(pre);
   }
 
   function work() {
