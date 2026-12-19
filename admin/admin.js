@@ -430,10 +430,11 @@ const SITE_SECTIONS = [
     T('services.title_gray', 'Heading — gray part'), T('services.title_black', 'Heading — black part'), T('services.stack_title', 'Design stack title'),
     { k: 'services.tools', t: 'multi', label: 'Design stack icons', options: ['figma', 'framer', 'trello', 'jira', 'notion', 'chatgpt', 'claude'] },
     { k: 'services.items', t: 'list', label: 'Services', title: 'label', item: [{ k: 'icon', t: 'select', label: 'Icon', options: ['strategy', 'e2e', 'ai', 'dashboard', 'mobile', 'design-system'] }, T('label', 'Text')], blank: { icon: 'strategy', label: 'New service' } } ] },
+  { title: 'My work history', fields: [
+    T('about.history_title', 'Section title'),
+    { k: 'about.jobs', t: 'list', label: 'Work history', hint: 'Newest on top — the first 3 are shown on the site. Drag to reorder.', title: 'company', sub: 'years', item: [T('company', 'Company'), T('role', 'Role'), T('years', 'Years')], blank: { company: 'Company', role: 'Role', years: '2026 – Present' } } ] },
   { title: 'About', fields: [
     T('about.title_gray', 'Heading — gray part'), T('about.title_black', 'Heading — black part'), { k: 'about.photo', t: 'image', label: 'Photo' },
-    T('about.history_title', 'Work history title'),
-    { k: 'about.jobs', t: 'list', label: 'Work history', hint: 'The first 3 are shown.', title: 'company', sub: 'years', item: [T('company', 'Company'), T('role', 'Role'), T('years', 'Years')], blank: { company: 'Company', role: 'Role', years: '2026 – Present' } },
     { k: 'about.bio', t: 'list', label: 'Bio paragraphs', title: 'bold', item: [{ k: 'bold', t: 'textarea', label: 'Opening (black)' }, { k: 'rest', t: 'textarea', label: 'Rest (gray)' }], blank: { bold: '', rest: '' } } ] },
   { title: 'Profile & links', fields: [T('name', 'Name'), T('role', 'Role'), { k: 'avatar', t: 'image', label: 'Avatar' }, T('email', 'Email'), T('whatsapp', 'WhatsApp / book-a-call link'), T('instagram', 'Instagram link'), T('linkedin', 'LinkedIn link'), T('location', 'Location')] },
   { title: 'Trusted by', fields: [T('trusted.label', 'Text'), T('trusted.label_bold', 'Bold word')] },
